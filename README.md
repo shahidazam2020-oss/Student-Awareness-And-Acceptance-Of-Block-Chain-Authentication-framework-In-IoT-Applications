@@ -522,7 +522,7 @@ Research interests:
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence` · `Machine Learning`  · `Deep Learning`  · `Healthcare AI`
+`Artificial Intelligence` · `Machine Learning`  · `Deep Learning`  · `Healthcare AI`  · `Predictive Modeling`
 
 ---
 ### Connect With Me
