@@ -520,6 +520,8 @@ Research interests:
 - Data Analytics
 - Academic and Quantitative Research
 
+### 🔬 Research Interests
+
 ### Connect With Me
 
 - 💻 GitHub: https://github.com/shahidazam2020-oss
