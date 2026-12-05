@@ -522,7 +522,7 @@ Research interests:
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`
+`Artificial Intelligence` · `Machine Learning`
 
 ---
 ### Connect With Me
