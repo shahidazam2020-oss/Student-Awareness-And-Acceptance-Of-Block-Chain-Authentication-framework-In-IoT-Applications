@@ -509,7 +509,8 @@ Student-Awareness-And-Acceptance-Of-Block-Chain-Authentication-framework-In-IoT-
 
 **MS Computer Science | Artificial Intelligence**
 
-Institute of Management Sciences, Peshawar, Pakistan
+MS Computer Science with specialization in Artificial Intelligence  
+Institute of Management Sciences, Peshawar, Pakistan.
 
 
 ### 🔬 Research Interests
