@@ -511,14 +511,6 @@ Student-Awareness-And-Acceptance-Of-Block-Chain-Authentication-framework-In-IoT-
 
 Institute of Management Sciences, Peshawar, Pakistan
 
-Research interests:
-
-- Artificial Intelligence and Machine Learning
-- Blockchain Technology
-- Internet of Things
-- Cybersecurity
-- Data Analytics
-- Academic and Quantitative Research
 
 ### 🔬 Research Interests
 
