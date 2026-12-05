@@ -522,6 +522,9 @@ Research interests:
 
 ### 🔬 Research Interests
 
+`Artificial Intelligence`
+
+---
 ### Connect With Me
 
 - 💻 GitHub: https://github.com/shahidazam2020-oss
